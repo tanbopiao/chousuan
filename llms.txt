@@ -1,0 +1,34 @@
+# 筹算（chousuan）— texify 收编版
+
+> 筹算 — 收编存档与社区延续版 of VikParuchuri/texify (Math OCR model that outputs LaTeX and markdown)
+
+## About
+
+- Upstream project: https://github.com/VikParuchuri/texify
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: GPL-3.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- data/
+- docs/
+- scripts/
+- texify/
+
+## Key files
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- NOTICE
+- README.md
+- benchmark.py
+- llms.txt
+- ocr_app.py
+- ocr_image.py
+- poetry.lock
